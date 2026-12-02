@@ -1,0 +1,181 @@
+route_number,route_destination,route_name
+211,Unknown,Standby
+22,Polo Park,Portage
+22,Unicity,Portage
+220,Rouge & Assiniboine,Crestview - Westwood
+220,St. Charles,Crestview - Westwood
+223,Lumsden,Charleswood - Cavalier
+223,Westdale,Charleswood - Cavalier
+224,Polo Park,Sherwin - Valour
+224,RRC Polytech,Sherwin - Valour
+224,Tecumseh Loop,Sherwin - Valour
+28,Seel Station,Arlington - Stafford
+28,Templeton Walmart,Arlington - Stafford
+31,Riverbend,Waterfront - North Main
+31,The Forks,Waterfront - North Main
+330,Garden City Hub,Murray - Grey
+330,Levis & Nairn,Murray - Grey
+330,Main & Murray,Murray - Grey
+330,McLeod & Louelda,Murray - Grey
+330,Templeton Walmart,Murray - Grey
+332,Garden City Hub,Amber Trails - Church
+332,Old Commonwealth,Amber Trails - Church
+332,Selkirk & McPhillips,Amber Trails - Church
+332,Waterford Green,Amber Trails - Church
+334,Garden City Hub,Watson - Dr. Jose Rizal
+334,Waterford Green,Watson - Dr. Jose Rizal
+336,Dr Jose Rizal,Templeton - Tyndall Park
+336,Fife Loop,Templeton - Tyndall Park
+336,Garden City Hub,Templeton - Tyndall Park
+336,Old Commonweath,Templeton - Tyndall Park
+336,Templeton Walmart,Templeton - Tyndall Park
+336,Waterford Green,Templeton - Tyndall Park
+37,Cathedral & Main,Jefferson
+37,Waterford Green,Jefferson
+38,Garden City Hub,Mountain - Munroe
+38,Kildonan Place,Mountain - Munroe
+39,Cathedral & Main,Inkster
+39,Waterford Green,Inkster
+43,Downtown,Watt - Logan
+43,Gateway,Watt - Logan
+43,RRC Polytech,Watt - Logan
+440,Crossroads Station,Rougeau - Plessis
+440,Lakeside Meadows,Rougeau - Plessis
+442,Henderson & Northdale,Concordia - North Kildonan
+442,Kildonan Place Hub,Concordia - North Kildonan
+442,South Bound Henderson & Northdale,Concordia - North Kildonan
+442,Springfield Loop,Concordia - North Kildonan
+444,Kildonan Place Hub,Devonshire - Redonda
+444,Summerlea,Devonshire - Redonda
+446,Kildonan Place,Peguis - Donwood
+446,Whellams Lane,Peguis - Donwood
+48,Crossroads Station,Transcona Blvd - McMeans
+48,Redonda & Pandora,Transcona Blvd - McMeans
+551,Paterson & Lagimodiere,Watt - Windsor Park
+551,Watt & Leighton,Watt - Windsor Park
+552,Avalon Loop,Aldgate - Meadowood
+552,South St. Vital,Aldgate - Meadowood
+552,St. Vital Centre,Aldgate - Meadowood
+556,Plaza Dr,Beliveau
+556,Sage Creek,Beliveau
+557,Fermor & St. Marys,Island Lakes - Morley
+557,Sage Creek,Island Lakes - Morley
+557,Windermere,Island Lakes - Morley
+558,Avalon Loop,Southglen - Cottonwood
+558,East Mint,Southglen - Cottonwood
+641,Beaumont Station,Lindenwoods West
+641,Commerce Loop,Lindenwoods West
+642,Henlow & Fultz,Lindenwoods East
+642,Seel Station,Lindenwoods East
+649,Fort Whyte Alive,Chevrier
+649,Seel Station,Chevrier
+650,Fort Whyte Alive,McGillivray
+650,Seel Station,McGillivray
+662,Markham Station via Richmond West,Richmond
+662,University of Manitoba,Richmond
+664,Outlet Mall,Taylor - West Taylor
+664,Stafford & Pembina,Taylor - West Taylor
+671,Prairie Pointe,Dalhousie
+671,University of Manitoba,Dalhousie
+672,Prairie Pointe,Killarney
+672,University of Manitoba,Killarney
+676,Bridgwater,North Town - Burland
+676,Creek Bend via Burland,North Town - Burland
+676,Dakota,North Town - Burland
+677,Beaumont Station,Wilkes
+677,Outlet Mall,Wilkes
+678,Arbour Meadow & Bridgeland,Waverley West - Chancellor
+678,Freedman Terminal,Waverley West - Chancellor
+678,South Pointe,Waverley West - Chancellor
+679,Freedman Terminal,Waverley
+679,Seel Station,Waverley
+680,Polo Park Hub,River Heights - Cambridge
+680,Seel Station,River Heights - Cambridge
+690,Kenaston via Fort Garry Industrial Park,Industrial
+690,Seel Station via Fort Garry Industrial Park,Industrial
+691,Seel Station via Chevrier,Whyte Ridge
+691,Whyte Ridge via Scurfield,Whyte Ridge
+694,Fort Garry Industrial Park via,Wildwood
+694,Seel Station via Wildwood,Wildwood
+70,Polo Park,Roblin
+70,Unicity,Roblin
+74,Polo Park,Kenaston - Keewatin
+74,University of Manitoba,Kenaston - Keewatin
+74,Waterford Green,Kenaston - Keewatin
+833,Tecumseh Loop,Burrows
+833,Tyndall Park,Burrows
+881,North Inkster Industrial,Brookside
+881,RRC Polytech,Brookside
+883,Grace Hospital,Murray Park
+883,Saskatchewan Loop,Murray Park
+884,Portage,Keewatin
+884,Waterford Green,Keewatin
+885,Cathcart & Grant,Rannock - Westwood
+885,Dale & Windmill,Rannock - Westwood
+885,Ronald & Portage,Rannock - Westwood
+885,Unicity,Rannock - Westwood
+886,South Transcona,Dugald
+886,Stadacona,Dugald
+887,St. Boniface Industrial Park,Dugald
+887,Stadacona,Dugald
+888,Norwood,Tache
+888,Whittier Park,Tache
+889,Tecumseh Loop,Sherbrook Express - Pembina Express
+889,University of Manitoba,Sherbrook Express - Pembina Express
+895,Jubilee Station,Morley
+895,Riverview,Morley
+91,Baylor & Killarney,St. Norbert
+91,St. Norbert,St. Norbert
+BLUE,Downtown,Route BLUE BLUE
+BLUE,St. Norbert,Route BLUE BLUE
+BLUE,Unicity Shopping Centre,Route BLUE BLUE
+BLUE,University of Manitoba,Route BLUE BLUE
+D10,Kildonan Place,Panet - Adsum
+D10,Waterford Green,Panet - Adsum
+D11,Beaumont Station,Salter - Stafford
+D11,Downtown,Salter - Stafford
+D11,Templeton & Salter,Salter - Stafford
+D12,The Airport,Ellice
+D12,The Forks,Ellice
+D13,The Airport,Sargent
+D13,The Forks,Sargent
+D14,Redonda & Pandora,Dugald - Broadway
+D14,Wall Street,Dugald - Broadway
+D15,Downtown,Archibald - Ness
+D15,Sage Creek,Archibald - Ness
+D15,Unicity,Archibald - Ness
+D16,Downtown,Academy
+D16,Polo Park,Academy
+D17,Kildonan Place,Talbot - Selkirk
+D17,RRC Polytech,Talbot - Selkirk
+D17,Selkirk & McPhillips,Talbot - Selkirk
+D18,Downtown,Notre Dame
+D18,RRC Polytech,Notre Dame
+D19,Downtown,Corydon
+D19,The Zoo,Corydon
+F5,Fort Rouge Station,McPhillips - Donald
+F5,Garden City Centre,McPhillips - Donald
+F6,South St. Vital,McGregor - Osborne
+F6,Templeton & Salter,McGregor - Osborne
+F7,Broadway & Portage,St. Anne's - Provencher
+F7,Creek Bend,St. Anne's - Provencher
+F8,Downtown,Henderson - Pembina
+F8,Glenway,Henderson - Pembina
+F8,University of Manitoba,Henderson - Pembina
+F9,Kildonan Place,Lagimodiere - Abinojii Mikanah
+F9,Lakewood at Vermillion,Lagimodiere - Abinojii Mikanah
+F9,University of Manitoba,Lagimodiere - Abinojii Mikanah
+FX2,Downtown,Route FX2 Main - St. Mary's
+FX2,Garden City Centre,Route FX2 Main - St. Mary's
+FX2,St. Vital Centre,Route FX2 Main - St. Mary's
+FX3,Concert Hall,Route FX3 Regent - Grant
+FX3,Downtown,Route FX3 Regent - Grant
+FX3,Grant at Cathcart,Route FX3 Regent - Grant
+FX3,Kildonan Place Hub,Route FX3 Regent - Grant
+FX3,Redonda & Pandora,Route FX3 Regent - Grant
+FX3,Regent & Plessis,Route FX3 Regent - Grant
+FX3,Sturgeon & Murray Park,Route FX3 Regent - Grant
+FX4,Downtown,Route FX4 Gateway - Portage
+FX4,Gateway at McLeod,Route FX4 Gateway - Portage
+FX4,Polo Park Hub,Route FX4 Gateway - Portage
+FX4,Raleigh & Knowles,Route FX4 Gateway - Portage
