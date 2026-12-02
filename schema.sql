@@ -1,4 +1,4 @@
-IF OBJECT_ID('dbo.Route', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Route', 'U') IS NULL
 CREATE TABLE Route (
     route_number        VARCHAR(10) NOT NULL,
     route_destination   VARCHAR(100) NOT NULL,
@@ -7,14 +7,14 @@ CREATE TABLE Route (
 );
 GO
 
-IF OBJECT_ID('dbo.Bus_Stop', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Bus_Stop', 'U') IS NULL
 CREATE TABLE Bus_Stop (
     stop_number INT         NOT NULL PRIMARY KEY,
     location    VARCHAR(60) NOT NULL
 );
 GO
 
-IF OBJECT_ID('dbo.Date', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Date', 'U') IS NULL
 CREATE TABLE [Date] (
     [date]      DATE        NOT NULL PRIMARY KEY,
     day_of_week VARCHAR(10) NOT NULL,
@@ -22,7 +22,7 @@ CREATE TABLE [Date] (
 );
 GO
 
-IF OBJECT_ID('dbo.Route_Stop', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Route_Stop', 'U') IS NULL
 CREATE TABLE Route_Stop (
     route_number        VARCHAR(10)     NOT NULL,
     route_destination   VARCHAR(100)    NOT NULL,
@@ -34,7 +34,7 @@ CREATE TABLE Route_Stop (
 );
 GO
 
-IF OBJECT_ID('dbo.Weather', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Weather', 'U') IS NULL
 CREATE TABLE Weather (
     observation_time    DATETIME2(0)    NOT NULL PRIMARY KEY,
     [date]              DATE            NOT NULL REFERENCES [Date]([date]),
@@ -48,7 +48,7 @@ CREATE TABLE Weather (
 );
 GO
 
-IF OBJECT_ID('dbo.Stop_Event', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Stop_Event', 'U') IS NULL
 CREATE TABLE Stop_Event (
     event_id            BIGINT          NOT NULL PRIMARY KEY,
     schedule_time       DATETIME2(0)    NOT NULL,
@@ -62,14 +62,14 @@ CREATE TABLE Stop_Event (
 );
 GO
 
-IF OBJECT_ID('dbo.Performance_Event', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Performance_Event', 'U') IS NULL
 CREATE TABLE Performance_Event (
     event_id  BIGINT NOT NULL PRIMARY KEY REFERENCES Stop_Event(event_id),
     deviation INT    NOT NULL
 );
 GO
 
-IF OBJECT_ID('dbo.Pass_Up_Event', 'U') IS NULL
+IF OBJECT_ID('pulokhma.Pass_Up_Event', 'U') IS NULL
 CREATE TABLE Pass_Up_Event (
     event_id  BIGINT NOT NULL PRIMARY KEY REFERENCES Stop_Event(event_id),
     pass_up_type    VARCHAR(100) NOT NULL CHECK (pass_up_type IN ('Bus Full', 'Wheelchair Accommodation'))
