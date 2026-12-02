@@ -28,7 +28,7 @@ public class CsvImporter {
     public static void importDates(Connection connection, Path csvFile)
             throws IOException, SQLException {
 
-        // Prevent accidental duplicate imports.
+        
         try (PreparedStatement check = connection.prepareStatement(
                 "SELECT COUNT_BIG(*) FROM pulokhma.[Date]");
              ResultSet result = check.executeQuery()) {
@@ -63,7 +63,7 @@ public class CsvImporter {
              PreparedStatement statement =
                      connection.prepareStatement(sql)) {
 
-            // Validate expected CSV columns.
+            
             if (!parser.getHeaderMap().keySet().containsAll(
                     java.util.Arrays.asList(
                             "date", "day_of_week", "is_holiday"))) {
@@ -100,7 +100,7 @@ public class CsvImporter {
                 }
             }
 
-            // Insert any remaining records.
+            
             statement.executeBatch();
 
             connection.commit();
@@ -122,7 +122,7 @@ public class CsvImporter {
     public static void importWeather(Connection connection, Path csvFile)
             throws IOException, SQLException {
 
-        // Make sure the Weather table is empty before importing.
+        
         try (java.sql.Statement check = connection.createStatement();
             ResultSet result = check.executeQuery(
                     "SELECT COUNT_BIG(*) FROM pulokhma.Weather")) {
@@ -168,7 +168,7 @@ public class CsvImporter {
 
             for (CSVRecord record : parser) {
 
-                // Convert timestamp and date.
+                
                 LocalDateTime observationTime =
                         LocalDateTime.parse(
                                 record.get("observation_time").replace(" ", "T"));
@@ -182,7 +182,7 @@ public class CsvImporter {
                 statement.setDate(
                         2, Date.valueOf(weatherDate));
 
-                // Convert nullable decimal fields.
+                
                 setNullableDecimal(statement, 3, record.get("temperature"));
                 setNullableDecimal(statement, 4, record.get("dew_point"));
                 setNullableDecimal(statement, 5, record.get("wind_chill"));
@@ -190,7 +190,7 @@ public class CsvImporter {
                 setNullableDecimal(statement, 7, record.get("wind_speed"));
                 setNullableDecimal(statement, 8, record.get("visibility"));
 
-                // Convert nullable weather_type.
+                
                 String weatherType = record.get("weather_type");
 
                 if (weatherType == null || weatherType.trim().isEmpty()) {
@@ -207,7 +207,7 @@ public class CsvImporter {
                 }
             }
 
-            // Execute any remaining rows.
+            
             statement.executeBatch();
 
             connection.commit();
@@ -226,7 +226,7 @@ public class CsvImporter {
     }
 
 
-    // Helper method for nullable decimal values.
+    
     private static void setNullableDecimal(
             PreparedStatement statement,
             int parameterIndex,
@@ -477,7 +477,7 @@ public class CsvImporter {
 
         final int COMMIT_INTERVAL = 10000;
 
-        // Find the last successfully committed event ID.
+        
         String progressSql =
                 "SELECT COUNT_BIG(*) AS total_records, "
                 + "MAX(event_id) AS max_event_id "
@@ -496,7 +496,7 @@ public class CsvImporter {
 
             if (existingCount > 0) {
 
-                // Event IDs must start at 1 and be sequential.
+                
                 if (existingCount != maxId) {
                     throw new IllegalStateException(
                             "Stop_Event contains gaps or unexpected IDs. "
@@ -556,12 +556,12 @@ public class CsvImporter {
 
                 long eventId = Long.parseLong(record.get("event_id"));
 
-                // Skip records already committed during an earlier run.
+                
                 if (eventId <= lastImportedId) {
                     continue;
                 }
 
-                // Ensure that no IDs are missing.
+                
                 if (eventId != expectedNextId) {
                     throw new IllegalArgumentException(
                             "Unexpected event ID. Expected "
@@ -597,13 +597,13 @@ public class CsvImporter {
                 pendingRecords++;
                 expectedNextId++;
 
-                // Execute a JDBC batch every 1,000 records.
+                
                 if (pendingRecords >= BATCH_SIZE) {
                     statement.executeBatch();
                     pendingRecords = 0;
                 }
 
-                // Commit every 10,000 newly imported records.
+                
                 if (insertedThisRun % COMMIT_INTERVAL == 0) {
 
                     if (pendingRecords > 0) {
@@ -619,7 +619,7 @@ public class CsvImporter {
                 }
             }
 
-            // Execute any remaining records.
+            
             if (pendingRecords > 0) {
                 statement.executeBatch();
             }
@@ -655,7 +655,7 @@ public class CsvImporter {
 
         final int COMMIT_INTERVAL = 10000;
 
-        // Find the largest event ID already imported.
+        
         String progressSql =
                 "SELECT COUNT_BIG(*) AS total_records, "
                 + "MAX(event_id) AS max_event_id "
@@ -674,8 +674,7 @@ public class CsvImporter {
 
             if (existingCount > 0) {
 
-                // Performance event IDs should be contiguous
-                // from 1 through the maximum existing ID.
+                
                 if (existingCount != maxId) {
                     throw new IllegalStateException(
                             "Performance_Event contains gaps. "
@@ -726,12 +725,12 @@ public class CsvImporter {
 
                 long eventId = Long.parseLong(record.get("event_id"));
 
-                // The file is ordered by event ID.
+                
                 if (eventId <= lastImportedId) {
                     continue;
                 }
 
-                // Ensure the remaining CSV IDs are increasing.
+                
                 if (eventId <= previousEventId) {
                     throw new IllegalArgumentException(
                             "Performance event IDs are not in ascending order.");

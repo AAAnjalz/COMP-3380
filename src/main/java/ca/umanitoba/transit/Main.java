@@ -12,13 +12,6 @@ public class Main {
                      DatabaseConnection.getConnection()) {
 
             System.out.println("Connected to SQL Server!");
-
-            System.out.println(
-                    "Starting Pass_Up_Event table import...");
-
-            CsvImporter.importPassUpEvents(
-                    connection,
-                    Paths.get("data", "pass_up.csv"));
         }
 
         System.out.println("Program finished.");
