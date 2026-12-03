@@ -6,7 +6,6 @@ A Java command-line application for analyzing Winnipeg Transit data using Micros
 
 ## Requirements
 
-- Java 11 or newer
 - Maven
 - Access to Uranium SQL Server
 - University VPN if off campus
@@ -15,14 +14,7 @@ A Java command-line application for analyzing Winnipeg Transit data using Micros
 
 1. Open the terminal in the project directory containing `pom.xml`.
 
-2. Create an `auth.cfg` file with your database credentials:
-
-   ```properties
-   username=your_username
-   password=your_password
-   ```
-
-3. Compile and run the program:
+2. Compile and run the program:
 
    ```bash
    mvn compile exec:java -Dexec.mainClass=ca.umanitoba.transit.Main
